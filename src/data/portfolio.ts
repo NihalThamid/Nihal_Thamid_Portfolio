@@ -114,9 +114,9 @@ export const PROFILE = {
   location: 'Dhaka, Bangladesh',
   email: 'hnihalthamid@gmail.com',
   phone: '+880 1781-056106',
-  portraitAsset: '/assets/nihal-portrait.webp',
-  workspaceAsset: '/assets/nihal-workspace.webp', // Optional replaceable photo
-  cvAsset: '/assets/nihal-thamid-cv.pdf',
+  portraitAsset: `${import.meta.env.BASE_URL}assets/nihal-portrait.webp',
+  workspaceAsset: `${import.meta.env.BASE_URL}assets/nihal-workspace.webp', // Optional replaceable photo
+  cvAsset: `${import.meta.env.BASE_URL}assets/nihal-thamid-cv.pdf',
   cvDownloadName: 'Nihal-Thamid-CV.pdf',
   social: {
     github: 'https://github.com/NihalThamid',
@@ -280,8 +280,8 @@ export const PROJECTS: ProjectItem[] = [
     visualDirection: 'Purple, modern, technology-focused',
     liveUrl: 'https://nexora-toolpilot.onrender.com/',
     displayUrl: 'nexora-toolpilot.onrender.com',
-    previewImage: '/assets/projects/nexora-toolpilot-preview.webp',
-    fullPageImage: '/assets/projects/nexora-toolpilot.webp',
+    previewImage: `${import.meta.env.BASE_URL}assets/projects/nexora-toolpilot-preview.webp',
+    fullPageImage: `${import.meta.env.BASE_URL}assets/projects/nexora-toolpilot.webp',
     alt: 'NEXORA ToolPilot homepage screenshot showing AI tools discovery hero and purple SaaS platform layout',
     featured: true,
     shortDescription:
@@ -306,8 +306,8 @@ export const PROJECTS: ProjectItem[] = [
     visualDirection: 'Premium dark interface with gold accents',
     liveUrl: 'https://purebullion.com/',
     displayUrl: 'purebullion.com',
-    previewImage: '/assets/projects/purebullion-preview.webp',
-    fullPageImage: '/assets/projects/purebullion.webp',
+    previewImage: `${import.meta.env.BASE_URL}assets/projects/purebullion-preview.webp',
+    fullPageImage: `${import.meta.env.BASE_URL}assets/projects/purebullion.webp',
     alt: 'PureBullion homepage screenshot showing dark financial intelligence dashboard with gold accents',
     shortDescription:
       'Financial intelligence platform uniting market research, stock screening, curated news, watchlists, and investor community messaging in a refined dark interface.',
@@ -331,8 +331,8 @@ export const PROJECTS: ProjectItem[] = [
     visualDirection: 'Minimal editorial layout with refined typography',
     liveUrl: 'https://tonekeyboard.ch/',
     displayUrl: 'tonekeyboard.ch',
-    previewImage: '/assets/projects/tone-keyboard-preview.webp',
-    fullPageImage: '/assets/projects/tone-keyboard.webp',
+    previewImage: `${import.meta.env.BASE_URL}assets/projects/tone-keyboard-preview.webp',
+    fullPageImage: `${import.meta.env.BASE_URL}assets/projects/tone-keyboard.webp',
     alt: 'Tone Keyboard homepage screenshot showing Swiss privacy-first virtual keyboard landing page',
     shortDescription:
       'Product website for a Swiss privacy-first communication layer offering deterministic, context-aware tone suggestions inside mobile keyboards.',
@@ -356,8 +356,8 @@ export const PROJECTS: ProjectItem[] = [
     visualDirection: 'Bold red, white, and editorial layout',
     liveUrl: 'https://cyrilcallisterfoundation.org/',
     displayUrl: 'cyrilcallisterfoundation.org',
-    previewImage: '/assets/projects/cyril-callister-preview.webp',
-    fullPageImage: '/assets/projects/cyril-callister.webp',
+    previewImage: `${import.meta.env.BASE_URL}assets/projects/cyril-callister-preview.webp',
+    fullPageImage: `${import.meta.env.BASE_URL}assets/projects/cyril-callister.webp',
     alt: 'Cyril Callister Foundation museum website screenshot featuring bold red editorial layout and online shop',
     shortDescription:
       'Heritage museum and online shop celebrating the inventor of Vegemite in Beaufort, Victoria — combining visitor planning, events, tours, and merchandise eCommerce.',
@@ -381,8 +381,8 @@ export const PROJECTS: ProjectItem[] = [
     visualDirection: 'Luxury, clean, high-trust B2B presentation',
     liveUrl: 'https://veniceoftheeast.kinsta.cloud/',
     displayUrl: 'veniceoftheeast.kinsta.cloud',
-    previewImage: '/assets/projects/venice-of-the-east-preview.webp',
-    fullPageImage: '/assets/projects/venice-of-the-east.webp',
+    previewImage: `${import.meta.env.BASE_URL}assets/projects/venice-of-the-east-preview.webp',
+    fullPageImage: `${import.meta.env.BASE_URL}assets/projects/venice-of-the-east.webp',
     alt: 'Venice of the East B2B fine jewelry manufacturer website screenshot',
     shortDescription:
       'Corporate showcase for a B2B fine jewelry manufacturer specializing in colored gemstones, CAD modeling, casting, and custom production collections.',
@@ -406,8 +406,8 @@ export const PROJECTS: ProjectItem[] = [
     visualDirection: 'Clean, calm, purple and white healthcare system',
     liveUrl: 'https://mitogenesis.health/',
     displayUrl: 'mitogenesis.health',
-    previewImage: '/assets/projects/mitogenesis-health-preview.webp',
-    fullPageImage: '/assets/projects/mitogenesis-health.webp',
+    previewImage: `${import.meta.env.BASE_URL}assets/projects/mitogenesis-health-preview.webp',
+    fullPageImage: `${import.meta.env.BASE_URL}assets/projects/mitogenesis-health.webp',
     alt: 'Mitogenesis Health integrative medicine clinic website screenshot in purple and white',
     shortDescription:
       'Integrative medicine clinic website based in Scottsdale, featuring categorized treatments, condition pathways, educational publishing, and patient portal access.',
