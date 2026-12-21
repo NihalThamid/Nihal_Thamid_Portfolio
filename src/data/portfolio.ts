@@ -1,0 +1,625 @@
+export interface SnapshotMetric {
+  id: string;
+  value: string;
+  label: string;
+  detail: string;
+}
+
+export interface ExpertiseItem {
+  id: string;
+  index: string;
+  title: string;
+  description: string;
+  tags: string[];
+  icon: 'code' | 'layers' | 'cart' | 'terminal' | 'workflow' | 'plug' | 'shield';
+  span?: 'wide' | 'normal';
+}
+
+export type ProjectFilter =
+  | 'All'
+  | 'SaaS & AI'
+  | 'WordPress & CMS'
+  | 'eCommerce'
+  | 'Financial'
+  | 'Healthcare';
+
+export interface ProjectItem {
+  id: string;
+  index: string;
+  name: string;
+  category: string;
+  filterTags: Exclude<ProjectFilter, 'All'>[];
+  visualDirection: string;
+  liveUrl: string;
+  displayUrl: string;
+  previewImage: string;
+  fullPageImage: string;
+  alt: string;
+  featured?: boolean;
+  shortDescription: string;
+  contribution: string;
+  contributionVerified: boolean;
+  technologies: string[];
+  techVerified: boolean;
+  highlights: string[];
+}
+
+export interface ArchiveProject {
+  name: string;
+  url: string;
+  displayUrl: string;
+  scope: string;
+  category: string;
+}
+
+export type TechCategory =
+  | 'All'
+  | 'Development'
+  | 'WordPress'
+  | 'Dynamic'
+  | 'eCommerce'
+  | 'AI & Automation'
+  | 'CRM & Integration'
+  | 'Performance';
+
+export interface TechItem {
+  name: string;
+  category: Exclude<TechCategory, 'All'>;
+  glyph: string;
+}
+
+export interface ExperienceItem {
+  id: string;
+  role: string;
+  company: string;
+  department?: string;
+  location: string;
+  period: string;
+  periodEditable?: boolean;
+  summary: string;
+  responsibilities: string[];
+}
+
+export interface ProcessStep {
+  index: string;
+  title: string;
+  description: string;
+}
+
+export interface Testimonial {
+  id: string;
+  quote: string;
+  author: string;
+  role: string;
+  organization: string;
+  verified: boolean;
+}
+
+// ============================================================
+// PERSONAL PROFILE — Edit your details in one central file
+// ============================================================
+export const PROFILE = {
+  brandName: 'Nihal Thamid',
+  fullLegalName: 'H.M.F Al Nihal Thamid Noshin',
+  domain: 'https://nihalthamid.com',
+  displayDomain: 'nihalthamid.com',
+  roleLine: 'Full-Stack WordPress Developer | Web Engineer | AI & Automation Enthusiast',
+  eyebrow: 'Full-Stack Web Developer',
+  tagline: 'Engineering Digital Experiences. Building Smarter Businesses.',
+  heroHeadline: 'Building Digital Experiences That Move Businesses Forward.',
+  heroSupport:
+    'I transform ideas into powerful digital experiences through modern web development, scalable WordPress architecture, eCommerce solutions, and intelligent automation.',
+  intro:
+    "I'm Nihal Thamid, a versatile web developer specializing in WordPress engineering, dynamic website architecture, eCommerce development, API integrations, and intelligent business automation. I build scalable digital experiences that help businesses grow.",
+  location: 'Dhaka, Bangladesh',
+  email: 'hnihalthamid@gmail.com',
+  phone: '+880 1781-056106',
+  portraitAsset: '/assets/nihal-portrait.webp',
+  workspaceAsset: '/assets/nihal-workspace.webp', // Optional replaceable photo
+  cvAsset: '/assets/nihal-thamid-cv.pdf',
+  cvDownloadName: 'Nihal-Thamid-CV.pdf',
+  social: {
+    github: 'https://github.com/NihalThamid',
+    linkedin: 'https://linkedin.com/in/nihalthamid',
+    website: 'https://nihalthamid.com',
+    fiverr: '', // Owner: add Fiverr URL when ready
+  },
+  languages: [
+    { name: 'Bangla', level: 'Native' },
+    { name: 'English', level: 'Professional working proficiency' },
+  ],
+  education: [
+    {
+      institution: 'United International University',
+      program: 'Department of Computer Science & Engineering (CSE)',
+      location: 'Dhaka',
+    },
+    {
+      institution: 'R.C.C.I Public School & College',
+      program: 'HSC — Science (GPA 4.50, 2016)',
+      location: 'Rangpur',
+    },
+    {
+      institution: 'R.C.C.I Public School & College',
+      program: 'SSC — Science (GPA 4.25, 2014)',
+      location: 'Rangpur',
+    },
+  ],
+  certification: {
+    title: 'Full Stack Web Development',
+    provider: 'Shikhbe Shobai',
+    detail: '10-month intensive program',
+  },
+};
+
+// ============================================================
+// SECTION 6 — PROFESSIONAL SNAPSHOT (Editable verified facts)
+// ============================================================
+export const SNAPSHOT_METRICS: SnapshotMetric[] = [
+  {
+    id: 'exp',
+    value: '3+ Years',
+    label: 'WordPress Development Experience',
+    detail: 'Agency & corporate web delivery',
+  },
+  {
+    id: 'ecom',
+    value: 'WooCommerce & Shopify',
+    label: 'eCommerce Development',
+    detail: 'Custom stores & product architecture',
+  },
+  {
+    id: 'intl',
+    value: 'International',
+    label: 'Client Projects',
+    detail: 'Remote collaboration across time zones',
+  },
+  {
+    id: 'ai',
+    value: 'AI & Automation',
+    label: 'Workflow Engineering',
+    detail: 'APIs, n8n, Make & OpenAI integrations',
+  },
+];
+
+// ============================================================
+// SECTION 8 — CORE EXPERTISE (7 Interactive Service Cards)
+// ============================================================
+export const CORE_EXPERTISE: ExpertiseItem[] = [
+  {
+    id: 'wordpress',
+    index: '01',
+    title: 'WordPress Engineering',
+    description:
+      'Custom WordPress websites, theme development, plugin customization, Gutenberg blocks, and advanced maintainable functionality built for long-term scale.',
+    tags: ['Custom Themes', 'Plugins', 'Gutenberg', 'Elementor', 'Hooks & Filters'],
+    icon: 'code',
+    span: 'wide',
+  },
+  {
+    id: 'dynamic',
+    index: '02',
+    title: 'Dynamic Website Architecture',
+    description:
+      'Structured content systems using custom post types, taxonomies, dynamic templates, custom queries, and filterable listings.',
+    tags: ['ACF', 'CPT', 'JetEngine', 'Crocoblock', 'JetSmartFilters'],
+    icon: 'layers',
+    span: 'normal',
+  },
+  {
+    id: 'ecommerce',
+    index: '03',
+    title: 'eCommerce Development',
+    description:
+      'High-converting online storefronts with customized product architectures, checkout refinements, and seamless catalog experiences.',
+    tags: ['WooCommerce', 'Shopify', 'Store Customization', 'Catalog UX'],
+    icon: 'cart',
+    span: 'normal',
+  },
+  {
+    id: 'fullstack',
+    index: '04',
+    title: 'Frontend & Backend Engineering',
+    description:
+      'Responsive, accessible interfaces and clean server-side logic translating design briefs into crisp production code.',
+    tags: ['HTML5', 'CSS3', 'JavaScript', 'jQuery', 'AJAX', 'PHP'],
+    icon: 'terminal',
+    span: 'normal',
+  },
+  {
+    id: 'automation',
+    index: '05',
+    title: 'AI & Workflow Automation',
+    description:
+      'Connecting websites with intelligent pipelines that eliminate manual tasks, enrich leads, and automate recurring business workflows.',
+    tags: ['n8n', 'Make', 'Zapier', 'OpenAI API'],
+    icon: 'workflow',
+    span: 'normal',
+  },
+  {
+    id: 'crm-api',
+    index: '06',
+    title: 'CRM & API Integration',
+    description:
+      'Two-way data syncing between web platforms, marketing CRMs, external REST APIs, and event-driven webhooks.',
+    tags: ['HubSpot', 'GoHighLevel', 'REST API', 'Webhooks'],
+    icon: 'plug',
+    span: 'normal',
+  },
+  {
+    id: 'performance',
+    index: '07',
+    title: 'Performance & Security',
+    description:
+      'Hardening websites against downtime and threats while improving Core Web Vitals, caching layers, technical SEO indexing, and CDN delivery.',
+    tags: ['Cloudflare', 'Core Web Vitals', 'Technical SEO', 'Wordfence', 'Caching'],
+    icon: 'shield',
+    span: 'wide',
+  },
+];
+
+// ============================================================
+// SECTION 9 — SELECTED PROJECTS (Real Screenshots)
+// ============================================================
+export const PROJECT_FILTERS: ProjectFilter[] = [
+  'All',
+  'SaaS & AI',
+  'WordPress & CMS',
+  'eCommerce',
+  'Financial',
+  'Healthcare',
+];
+
+export const PROJECTS: ProjectItem[] = [
+  {
+    id: 'nexora-toolpilot',
+    index: '01',
+    name: 'NEXORA ToolPilot',
+    category: 'AI Tools Directory / SaaS / Affiliate Platform',
+    filterTags: ['SaaS & AI'],
+    visualDirection: 'Purple, modern, technology-focused',
+    liveUrl: 'https://nexora-toolpilot.onrender.com/',
+    displayUrl: 'nexora-toolpilot.onrender.com',
+    previewImage: '/assets/projects/nexora-toolpilot-preview.webp',
+    fullPageImage: '/assets/projects/nexora-toolpilot.webp',
+    alt: 'NEXORA ToolPilot homepage screenshot showing AI tools discovery hero and purple SaaS platform layout',
+    featured: true,
+    shortDescription:
+      'A modern SaaS and AI tools discovery platform designed for comparing software features, pricing tiers, free plans, and workflow stacks side by side.',
+    contribution:
+      'Editable: Confirm exact engineering scope, frontend/backend ownership, and platform architecture.',
+    contributionVerified: false,
+    technologies: ['Web App', 'UI Architecture', 'Directory & Filtering', 'Comparison Flows'],
+    techVerified: false,
+    highlights: [
+      'Featured software taxonomy & searchable directory structure',
+      'Side-by-side comparison matrix for AI, WordPress, and automation tools',
+      'Editorial guides, deals, and partner referral workflow pages',
+    ],
+  },
+  {
+    id: 'purebullion',
+    index: '02',
+    name: 'PureBullion',
+    category: 'Financial Intelligence / Digital Platform',
+    filterTags: ['Financial', 'WordPress & CMS'],
+    visualDirection: 'Premium dark interface with gold accents',
+    liveUrl: 'https://purebullion.com/',
+    displayUrl: 'purebullion.com',
+    previewImage: '/assets/projects/purebullion-preview.webp',
+    fullPageImage: '/assets/projects/purebullion.webp',
+    alt: 'PureBullion homepage screenshot showing dark financial intelligence dashboard with gold accents',
+    shortDescription:
+      'Financial intelligence platform uniting market research, stock screening, curated news, watchlists, and investor community messaging in a refined dark interface.',
+    contribution:
+      'Verified from CV: Custom theme development. Built the financial pre-launch website featuring embedded market charts, market clocks, countdown displays, FAQ sections, and waitlist form interface.',
+    contributionVerified: true,
+    technologies: ['WordPress', 'Custom Theme', 'JavaScript', 'CSS3', 'Embedded Market Data'],
+    techVerified: true,
+    highlights: [
+      'Custom-engineered dark & gold visual theme system',
+      'Embedded market intelligence charts, clocks, and interactive FAQ',
+      'Responsive conversion sections including membership & waitlist flows',
+    ],
+  },
+  {
+    id: 'tone-keyboard',
+    index: '03',
+    name: 'Tone Keyboard',
+    category: 'Communication Technology / SaaS',
+    filterTags: ['SaaS & AI'],
+    visualDirection: 'Minimal editorial layout with refined typography',
+    liveUrl: 'https://tonekeyboard.ch/',
+    displayUrl: 'tonekeyboard.ch',
+    previewImage: '/assets/projects/tone-keyboard-preview.webp',
+    fullPageImage: '/assets/projects/tone-keyboard.webp',
+    alt: 'Tone Keyboard homepage screenshot showing Swiss privacy-first virtual keyboard landing page',
+    shortDescription:
+      'Product website for a Swiss privacy-first communication layer offering deterministic, context-aware tone suggestions inside mobile keyboards.',
+    contribution:
+      'Editable: Confirm exact engineering, responsive implementation, or CMS build role.',
+    contributionVerified: false,
+    technologies: ['Responsive Web', 'Editorial Typography', 'Multilingual (EN/ES/AR)', 'Performance'],
+    techVerified: false,
+    highlights: [
+      'Multilingual support across English, Spanish, and Arabic (RTL-ready)',
+      'Structured editorial hierarchy articulating privacy & architecture',
+      'Clean comparison tables and public documentation directory',
+    ],
+  },
+  {
+    id: 'cyril-callister',
+    index: '04',
+    name: 'Cyril Callister Foundation',
+    category: 'Museum / Heritage / eCommerce',
+    filterTags: ['eCommerce', 'WordPress & CMS'],
+    visualDirection: 'Bold red, white, and editorial layout',
+    liveUrl: 'https://cyrilcallisterfoundation.org/',
+    displayUrl: 'cyrilcallisterfoundation.org',
+    previewImage: '/assets/projects/cyril-callister-preview.webp',
+    fullPageImage: '/assets/projects/cyril-callister.webp',
+    alt: 'Cyril Callister Foundation museum website screenshot featuring bold red editorial layout and online shop',
+    shortDescription:
+      'Heritage museum and online shop celebrating the inventor of Vegemite in Beaufort, Victoria — combining visitor planning, events, tours, and merchandise eCommerce.',
+    contribution:
+      'Editable: Confirm exact WordPress/WooCommerce build, migration, or customization scope.',
+    contributionVerified: false,
+    technologies: ['WordPress', 'WooCommerce', 'Events & Tours', 'Responsive Layout'],
+    techVerified: false,
+    highlights: [
+      'Integrated online Museum Shop with product listings & add-to-cart flow',
+      'Event booking highlights, group tour information, and visitor guide',
+      'Bold high-contrast red & yellow visual identity faithful to the museum',
+    ],
+  },
+  {
+    id: 'venice-of-the-east',
+    index: '05',
+    name: 'Venice of the East Gems & Jewelry',
+    category: 'B2B Jewelry / Corporate Website',
+    filterTags: ['WordPress & CMS', 'eCommerce'],
+    visualDirection: 'Luxury, clean, high-trust B2B presentation',
+    liveUrl: 'https://veniceoftheeast.kinsta.cloud/',
+    displayUrl: 'veniceoftheeast.kinsta.cloud',
+    previewImage: '/assets/projects/venice-of-the-east-preview.webp',
+    fullPageImage: '/assets/projects/venice-of-the-east.webp',
+    alt: 'Venice of the East B2B fine jewelry manufacturer website screenshot',
+    shortDescription:
+      'Corporate showcase for a B2B fine jewelry manufacturer specializing in colored gemstones, CAD modeling, casting, and custom production collections.',
+    contribution:
+      'Editable: Confirm exact WordPress implementation, layout development, or optimization scope.',
+    contributionVerified: false,
+    technologies: ['WordPress', 'Custom Sections', 'Performance Optimization', 'Kinsta Hosting'],
+    techVerified: false,
+    highlights: [
+      'Refined luxury presentation of craftsmanship & four-step process',
+      'Clear B2B capabilities showcase covering CAD, metals, and sourcing',
+      'Clean responsive photography grids tailored for international buyers',
+    ],
+  },
+  {
+    id: 'mitogenesis-health',
+    index: '06',
+    name: 'Mitogenesis Health',
+    category: 'Healthcare / Professional Website',
+    filterTags: ['Healthcare', 'WordPress & CMS'],
+    visualDirection: 'Clean, calm, purple and white healthcare system',
+    liveUrl: 'https://mitogenesis.health/',
+    displayUrl: 'mitogenesis.health',
+    previewImage: '/assets/projects/mitogenesis-health-preview.webp',
+    fullPageImage: '/assets/projects/mitogenesis-health.webp',
+    alt: 'Mitogenesis Health integrative medicine clinic website screenshot in purple and white',
+    shortDescription:
+      'Integrative medicine clinic website based in Scottsdale, featuring categorized treatments, condition pathways, educational publishing, and patient portal access.',
+    contribution:
+      'Verified from CV: Built categorized treatment and condition pages, nested navigation, article publishing, testimonial sections, enquiry links, and external patient portal access.',
+    contributionVerified: true,
+    technologies: ['WordPress', 'Dynamic Content', 'Nested Navigation', 'Technical SEO'],
+    techVerified: true,
+    highlights: [
+      'Categorized treatment & condition hierarchy with clear patient navigation',
+      'Editorial article publishing system (MitoChronicles) and affiliations',
+      'Direct enquiry routing and seamless external patient portal integration',
+    ],
+  },
+];
+
+// Additional verified projects listed on Nihal's CV PDF
+export const ARCHIVE_PROJECTS: ArchiveProject[] = [
+  {
+    name: 'LifeWave — 4wardhealth',
+    url: 'https://www.lifewave.com/4wardhealth',
+    displayUrl: 'lifewave.com/4wardhealth',
+    scope: 'Wellness product website with browsing by wellness need, campaign sections, and shopping catalogue CTAs.',
+    category: 'Health & Wellness',
+  },
+  {
+    name: 'Glow Dailey',
+    url: 'https://glowdailey.com',
+    displayUrl: 'glowdailey.com',
+    scope: 'Skincare eCommerce storefront with product collections, bundles, add-to-cart controls, ratings, and journal.',
+    category: 'eCommerce',
+  },
+  {
+    name: 'Ribbon & Roots',
+    url: 'https://ribbonandroots.com',
+    displayUrl: 'ribbonandroots.com',
+    scope: 'Personalized letter service with one-off and subscription plan selection, cart access, and submission forms.',
+    category: 'Subscription & eCommerce',
+  },
+  {
+    name: 'Ruhepunkt Andrea',
+    url: 'https://ruhepunkt-andrea.ch',
+    displayUrl: 'ruhepunkt-andrea.ch',
+    scope: 'German-language counselling website with service process pages, session pricing, and appointment enquiries.',
+    category: 'Professional Services',
+  },
+  {
+    name: 'NIAR Global',
+    url: 'https://niar-global.shop',
+    displayUrl: 'niar-global.shop',
+    scope: 'eCommerce storefront with categorized products, search, wishlist, customer sign-in, and recently viewed items.',
+    category: 'eCommerce',
+  },
+  {
+    name: 'Elk Grove Dog Poop Removal',
+    url: 'https://elkgrovedogpoop.com',
+    displayUrl: 'elkgrovedogpoop.com',
+    scope: 'Local pet-care service website presenting sanitation services in Elk Grove, California with direct call enquiries.',
+    category: 'Local Service',
+  },
+];
+
+// ============================================================
+// SECTION 10 — TECHNOLOGY ECOSYSTEM
+// ============================================================
+export const TECH_CATEGORIES: TechCategory[] = [
+  'All',
+  'Development',
+  'WordPress',
+  'Dynamic',
+  'eCommerce',
+  'AI & Automation',
+  'CRM & Integration',
+  'Performance',
+];
+
+export const TECHNOLOGIES: TechItem[] = [
+  // Development
+  { name: 'HTML5', category: 'Development', glyph: 'html5' },
+  { name: 'CSS3', category: 'Development', glyph: 'css3' },
+  { name: 'JavaScript', category: 'Development', glyph: 'javascript' },
+  { name: 'PHP', category: 'Development', glyph: 'api' },
+  { name: 'jQuery', category: 'Development', glyph: 'javascript' },
+  { name: 'AJAX', category: 'Development', glyph: 'api' },
+
+  // WordPress
+  { name: 'WordPress', category: 'WordPress', glyph: 'wordpress' },
+  { name: 'WooCommerce', category: 'WordPress', glyph: 'woocommerce' },
+  { name: 'Gutenberg', category: 'WordPress', glyph: 'wordpress' },
+  { name: 'Elementor', category: 'WordPress', glyph: 'wordpress' },
+  { name: 'Breakdance', category: 'WordPress', glyph: 'wordpress' },
+  { name: 'Divi', category: 'WordPress', glyph: 'wordpress' },
+  { name: 'WPBakery', category: 'WordPress', glyph: 'wordpress' },
+  { name: 'Avada', category: 'WordPress', glyph: 'wordpress' },
+
+  // Dynamic Development
+  { name: 'ACF', category: 'Dynamic', glyph: 'database' },
+  { name: 'CPT', category: 'Dynamic', glyph: 'database' },
+  { name: 'JetEngine', category: 'Dynamic', glyph: 'database' },
+  { name: 'Crocoblock', category: 'Dynamic', glyph: 'database' },
+  { name: 'JetSmartFilters', category: 'Dynamic', glyph: 'database' },
+
+  // eCommerce
+  { name: 'WooCommerce Stores', category: 'eCommerce', glyph: 'woocommerce' },
+  { name: 'Shopify', category: 'eCommerce', glyph: 'shopify' },
+
+  // AI & Automation
+  { name: 'n8n', category: 'AI & Automation', glyph: 'automation' },
+  { name: 'Make', category: 'AI & Automation', glyph: 'automation' },
+  { name: 'Zapier', category: 'AI & Automation', glyph: 'automation' },
+  { name: 'OpenAI API', category: 'AI & Automation', glyph: 'openai' },
+
+  // CRM & Integration
+  { name: 'HubSpot', category: 'CRM & Integration', glyph: 'api' },
+  { name: 'GoHighLevel', category: 'CRM & Integration', glyph: 'api' },
+  { name: 'REST API', category: 'CRM & Integration', glyph: 'api' },
+  { name: 'Webhooks', category: 'CRM & Integration', glyph: 'automation' },
+
+  // Performance & Infrastructure
+  { name: 'Cloudflare', category: 'Performance', glyph: 'cloudflare' },
+  { name: 'WP Rocket', category: 'Performance', glyph: 'speed' },
+  { name: 'LiteSpeed', category: 'Performance', glyph: 'speed' },
+  { name: 'Google Analytics 4', category: 'Performance', glyph: 'speed' },
+  { name: 'Google Tag Manager', category: 'Performance', glyph: 'speed' },
+];
+
+// ============================================================
+// SECTION 11 — PROFESSIONAL EXPERIENCE (Verified from CV)
+// ============================================================
+export const EXPERIENCE: ExperienceItem[] = [
+  {
+    id: 'scaleup',
+    role: 'WordPress Developer',
+    company: 'Scaleup IT Ltd. / Scaleup Agency — Betopia Group',
+    department: 'CMS Department',
+    location: 'Mohakhali, Dhaka',
+    period: 'Mar 2025 – Present',
+    summary:
+      'Delivering custom WordPress websites, dynamic architectures, eCommerce builds, API integrations, and performance engineering across international client accounts.',
+    responsibilities: [
+      'WordPress website development, responsive landing pages, and campaign experiences across healthcare, finance, eCommerce, real estate, and service sectors.',
+      'Dynamic website architecture using ACF, CPT, Gutenberg, Elementor, JetEngine, and WooCommerce with custom templates and queries.',
+      'Custom functionality, theme and plugin customization, and GSAP-style interactive experiences.',
+      'REST API, external data, CRM, analytics, marketing tool, AI feature, and workflow automation integrations.',
+      'Core Web Vitals, caching, CDN delivery, technical SEO, indexing, cross-browser consistency, and WordPress security troubleshooting.',
+      'Client requirement coordination, revisions, and timelines with designers, developers, and project managers across concurrent projects.',
+    ],
+  },
+  {
+    id: 'mit-solutions',
+    role: 'Frontend Developer',
+    company: 'MIT Solutions Ltd.',
+    location: 'Bangladesh',
+    period: 'Oct 2023 – Jul 2024',
+    summary:
+      'Focused on responsive frontend engineering, layout accuracy, UI bug resolution, and timely team delivery.',
+    responsibilities: [
+      'Built responsive user interfaces using HTML, CSS, JavaScript, and Bootstrap.',
+      'Converted design layouts into accurate, maintainable, cross-browser web pages.',
+      'Diagnosed and resolved UI issues while collaborating with teammates on delivery deadlines.',
+    ],
+  },
+  {
+    id: 'freelance',
+    role: 'Independent Web Developer & Automation Specialist',
+    company: 'Freelance Development',
+    location: 'Remote — International Clients',
+    period: 'Ongoing (Dates editable)',
+    periodEditable: true,
+    summary:
+      'Partnering directly with founders, agencies, and growing businesses on tailored WordPress builds, eCommerce platforms, and workflow automations.',
+    responsibilities: [
+      'End-to-end WordPress, WooCommerce, and Shopify implementation tailored to business objectives.',
+      'Dynamic filtering systems, landing pages, CRM hookups, and automated lead/notification pipelines.',
+      'Performance audits, technical SEO readiness, migrations, SSL/DNS configuration, and ongoing support.',
+    ],
+  },
+];
+
+// ============================================================
+// SECTION 12 — WORK PROCESS
+// ============================================================
+export const WORK_PROCESS: ProcessStep[] = [
+  {
+    index: '01',
+    title: 'Discover',
+    description: 'Understand business objectives, audience needs, and technical project requirements.',
+  },
+  {
+    index: '02',
+    title: 'Strategize',
+    description: 'Plan website architecture, dynamic data models, integrations, and user experience.',
+  },
+  {
+    index: '03',
+    title: 'Design & Develop',
+    description: 'Build responsive, maintainable, and scalable digital solutions with clean code.',
+  },
+  {
+    index: '04',
+    title: 'Integrate & Optimize',
+    description: 'Implement APIs, workflow automation, security hardening, and performance tuning.',
+  },
+  {
+    index: '05',
+    title: 'Deliver & Improve',
+    description: 'Launch, test across devices, refine Core Web Vitals, and support ongoing growth.',
+  },
+];
+
+// ============================================================
+// SECTION 13 — TESTIMONIALS (Auto-hidden when empty!)
+// Only add genuine, owner-approved client statements here.
+// ============================================================
+export const VERIFIED_TESTIMONIALS: Testimonial[] = [];

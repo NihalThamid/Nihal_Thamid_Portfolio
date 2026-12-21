@@ -1,0 +1,150 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Brand Palette — WooCommerce-inspired Purple */
+  --color-brand-primary: #7f54b3;
+  --color-brand-secondary: #9b72cf;
+  --color-brand-accent: #b99ade;
+  --color-brand-deep: #5d3a8a;
+
+  /* Neutrals — Dark */
+  --color-bg-dark: #100d14;
+  --color-surface-dark: #19151f;
+  --color-elevated-dark: #231d2b;
+  --color-border-dark: rgba(185, 154, 222, 0.14);
+  --color-ink-dark: #f5f3f8;
+  --color-muted-dark: #a69fb0;
+
+  /* Neutrals — Light */
+  --color-bg-light: #ffffff;
+  --color-surface-light: #f7f5fa;
+  --color-elevated-light: #efeaf6;
+  --color-border-light: rgba(36, 32, 43, 0.1);
+  --color-ink-light: #24202b;
+  --color-muted-light: #625b6d;
+
+  /* Typography */
+  --font-display: "Sora", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 5.5rem;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    transition: background-color 280ms cubic-bezier(0.16, 1, 0.3, 1),
+      color 280ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #9b72cf;
+    outline-offset: 2px;
+  }
+}
+
+/* Smooth theme transition utility */
+.theme-surface {
+  transition: background-color 280ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 280ms cubic-bezier(0.16, 1, 0.3, 1),
+    color 280ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 280ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Subtle architectural dot grid for hero / CTA background texture */
+.arch-grid {
+  background-image: linear-gradient(
+      to right,
+      rgba(127, 84, 179, 0.06) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(127, 84, 179, 0.06) 1px,
+      transparent 1px
+    );
+  background-size: 64px 64px;
+}
+
+.dark .arch-grid {
+  background-image: linear-gradient(
+      to right,
+      rgba(185, 154, 222, 0.055) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(185, 154, 222, 0.055) 1px,
+      transparent 1px
+    );
+}
+
+/* Keyframes for subtle floating abstract sculpture & preview scroll */
+@keyframes float-slow {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -14px, 0) rotate(3deg);
+  }
+}
+
+@keyframes float-reverse {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, 12px, 0) rotate(-4deg);
+  }
+}
+
+@keyframes orbit-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-float-slow {
+  animation: float-slow 8s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: float-reverse 10s ease-in-out infinite;
+}
+
+.animate-orbit-slow {
+  animation: orbit-spin 42s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-float-reverse,
+  .animate-orbit-slow {
+    animation: none !important;
+  }
+
+  html {
+    scroll-behavior: auto !important;
+  }
+}

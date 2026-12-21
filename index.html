@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nihal Thamid — Full-Stack WordPress Developer & Web Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Nihal Thamid, a Full-Stack WordPress Developer & Web Engineer specializing in dynamic websites, WooCommerce, API integrations, and AI automation."
+    />
+    <meta name="author" content="Nihal Thamid" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://nihalthamid.com/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nihal Thamid" />
+    <meta property="og:url" content="https://nihalthamid.com/" />
+    <meta property="og:title" content="Nihal Thamid — Full-Stack WordPress Developer & Web Engineer" />
+    <meta
+      property="og:description"
+      content="Engineering Digital Experiences. Building Smarter Businesses. Explore WordPress architecture, eCommerce builds, API integrations, and AI workflow automation."
+    />
+    <meta property="og:image" content="https://nihalthamid.com/assets/nihal-portrait.webp" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nihal Thamid — Full-Stack WordPress Developer & Web Engineer" />
+    <meta
+      name="twitter:description"
+      content="Engineering Digital Experiences. Building Smarter Businesses. WordPress architecture, eCommerce builds, API integrations, and AI automation."
+    />
+    <meta name="twitter:image" content="https://nihalthamid.com/assets/nihal-portrait.webp" />
+
+    <!-- Theme color -->
+    <meta name="theme-color" content="#100D14" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)" />
+
+    <!-- Favicon (minimal inline geometric monogram) -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237F54B3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='28' fill='%23FFFFFF'%3ENT%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Google Fonts: Sora, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Sora:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash before React mounts -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('nt-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved === 'light' || saved === 'dark' ? saved : prefersDark ? 'dark' : 'light';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+          document.documentElement.dataset.theme = theme;
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+
+    <!-- Structured Data: Person -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Nihal Thamid",
+        "alternateName": "H.M.F Al Nihal Thamid Noshin",
+        "url": "https://nihalthamid.com",
+        "image": "https://nihalthamid.com/assets/nihal-portrait.webp",
+        "jobTitle": "Full-Stack WordPress Developer & Web Engineer",
+        "description": "Versatile web developer specializing in WordPress engineering, dynamic website architecture, eCommerce development, API integrations, and intelligent business automation.",
+        "email": "mailto:hnihalthamid@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Dhaka",
+          "addressCountry": "BD"
+        },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Scaleup IT Ltd. — Betopia Group"
+        },
+        "sameAs": [
+          "https://github.com/NihalThamid",
+          "https://linkedin.com/in/nihalthamid",
+          "https://nihalthamid.com"
+        ],
+        "knowsAbout": [
+          "WordPress Development",
+          "WooCommerce",
+          "Shopify",
+          "Frontend Engineering",
+          "JavaScript",
+          "PHP",
+          "ACF",
+          "JetEngine",
+          "Crocoblock",
+          "REST API",
+          "AI Workflow Automation",
+          "n8n",
+          "Technical SEO"
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-bg-light text-ink-light dark:bg-bg-dark dark:text-ink-dark antialiased selection:bg-brand-primary/25 selection:text-brand-primary dark:selection:text-brand-accent">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
