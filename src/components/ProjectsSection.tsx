@@ -307,7 +307,7 @@ export function ProjectsSection() {
     return PROJECTS.filter((p) => p.filterTags.includes(activeFilter));
   }, [activeFilter]);
 
-  const showFeaturedSplit = activeFilter === 'All' && filteredProjects.length === 6;
+  const showFeaturedSplit = activeFilter === 'All' && filteredProjects.length >= 2;
   const featuredProject = showFeaturedSplit ? filteredProjects[0] : null;
   const gridProjects = showFeaturedSplit ? filteredProjects.slice(1) : filteredProjects;
 
@@ -429,21 +429,10 @@ export function ProjectsSection() {
           </motion.article>
         )}
 
-        {/* Supporting Projects Grid (Zero-orphan 6-col layout on All: 2 half-width + 3 third-width) */}
-        <div
-          className={cn(
-            'grid grid-cols-1 gap-6',
-            showFeaturedSplit
-              ? 'md:grid-cols-2 lg:grid-cols-6'
-              : 'md:grid-cols-2 lg:grid-cols-3',
-          )}
-        >
+        {/* Supporting Projects Grid (Symmetric 3x2 on desktop for 6 supporting projects) */}
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {gridProjects.map((project, idx) => {
-            const spanClass = showFeaturedSplit
-              ? idx < 2
-                ? 'lg:col-span-3'
-                : 'lg:col-span-2'
-              : '';
+            const spanClass = '';
 
             return (
               <motion.article
@@ -515,7 +504,7 @@ export function ProjectsSection() {
           })}
         </div>
 
-        {/* Additional Verified Projects from CV */}
+        {/* Additional Delivered Projects (Portfolio & CV Archive) */}
         <div className="mt-16 pt-12 border-t border-border-light dark:border-border-dark">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
             <div>
@@ -523,7 +512,7 @@ export function ProjectsSection() {
                 Additional Delivered Websites
               </h3>
               <p className="text-sm text-muted-light dark:text-muted-dark mt-1">
-                Verified project archive listed on Nihal Thamid&apos;s CV across eCommerce, wellness, and service brands.
+                Live eCommerce, Shopify, wellness, and service websites from Nihal Thamid&apos;s portfolio and CV archive.
               </p>
             </div>
           </div>

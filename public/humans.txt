@@ -1,0 +1,12 @@
+/* TEAM */
+Developer: Nihal Thamid
+Site: https://nihalthamid.com
+Contact: hnihalthamid@gmail.com
+Location: Dhaka, Bangladesh
+GitHub: https://github.com/NihalThamid
+LinkedIn: https://linkedin.com/in/nihalthamid
+
+/* SITE */
+Language: English
+Standards: HTML5, CSS3, Schema.org JSON-LD, OpenGraph, llms.txt
+Stack: React, TypeScript, Vite, Tailwind CSS, Motion, GSAP

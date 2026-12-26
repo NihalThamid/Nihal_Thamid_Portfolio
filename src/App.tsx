@@ -15,6 +15,7 @@ import { TechEcosystemSection } from '@/src/components/TechEcosystemSection';
 import { ExperienceSection } from '@/src/components/ExperienceSection';
 import { ProcessSection, TestimonialsSection } from '@/src/components/ProcessSection';
 import { CareerPositioningSection } from '@/src/components/CareerPositioningSection';
+import { FaqSection } from '@/src/components/FaqSection';
 import { ContactSection } from '@/src/components/ContactSection';
 import { Footer } from '@/src/components/Footer';
 
@@ -89,6 +90,7 @@ export default function App() {
           <ProcessSection />
           <TestimonialsSection />
           <CareerPositioningSection />
+          <FaqSection />
           <ContactSection />
         </main>
 

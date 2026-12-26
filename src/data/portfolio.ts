@@ -422,10 +422,49 @@ export const PROJECTS: ProjectItem[] = [
       'Direct enquiry routing and seamless external patient portal integration',
     ],
   },
+  {
+    id: 'baywise',
+    index: '07',
+    name: 'Baywise',
+    category: 'Financial Services / Tax & Bookkeeping',
+    filterTags: ['Financial', 'WordPress & CMS'],
+    visualDirection: 'Deep navy hero with clean light editorial sections and mint/pastel UI widgets',
+    liveUrl: 'https://thebaywise.com/',
+    displayUrl: 'thebaywise.com',
+    previewImage: `${import.meta.env.BASE_URL}assets/projects/baywise-preview.webp`,
+    fullPageImage: `${import.meta.env.BASE_URL}assets/projects/baywise.webp`,
+    alt: 'Baywise homepage screenshot showing dark navy hero for tax preparation, bookkeeping, and digital marketing services in El Sobrante, CA',
+    shortDescription:
+      'Bilingual (English & Spanish) website for a full-service tax preparation, bookkeeping, and digital marketing firm in El Sobrante, California — featuring IRS correspondence guidance, customer reviews, virtual tax prep options, and FAQs.',
+    contribution:
+      'Editable: Confirm exact WordPress/web development scope and custom implementation details.',
+    contributionVerified: false,
+    technologies: ['Responsive Web', 'Bilingual (EN/ES)', 'Lead Generation', 'Technical SEO'],
+    techVerified: false,
+    highlights: [
+      'High-contrast dark navy hero paired with custom financial dashboard graphics',
+      'Dedicated service architecture for Tax Preparation, Bookkeeping, and Digital Marketing',
+      'Google Reviews carousel, remote consultation CTAs, and structured FAQ accordion',
+    ],
+  },
 ];
 
-// Additional verified projects listed on Nihal's CV PDF
+// Additional delivered projects (portfolio & verified CV archive)
 export const ARCHIVE_PROJECTS: ArchiveProject[] = [
+  {
+    name: 'Beekman 1802',
+    url: 'https://beekman1802.com/',
+    displayUrl: 'beekman1802.com',
+    scope: 'Shopify eCommerce storefront for goat-milk skincare, bath, and body care collections with product lines and direct-to-consumer shopping flows.',
+    category: 'eCommerce · Shopify',
+  },
+  {
+    name: 'Porter & York',
+    url: 'https://porterandyork.com/',
+    displayUrl: 'porterandyork.com',
+    scope: 'Online butcher shop and direct-to-consumer eCommerce storefront featuring hand-cut prime beef, heritage pork, lamb, chicken, and seafood delivery.',
+    category: 'eCommerce',
+  },
   {
     name: 'LifeWave — 4wardhealth',
     url: 'https://www.lifewave.com/4wardhealth',
@@ -623,3 +662,53 @@ export const WORK_PROCESS: ProcessStep[] = [
 // Only add genuine, owner-approved client statements here.
 // ============================================================
 export const VERIFIED_TESTIMONIALS: Testimonial[] = [];
+
+// ============================================================
+// AEO & SEO — FREQUENTLY ASKED QUESTIONS
+// Keep synced with FAQPage JSON-LD in index.html
+// ============================================================
+export interface FaqItem {
+  id: string;
+  question: string;
+  answer: string;
+}
+
+export const FAQS: FaqItem[] = [
+  {
+    id: 'who',
+    question: 'Who is Nihal Thamid?',
+    answer:
+      'Nihal Thamid (H.M.F Al Nihal Thamid Noshin) is a Full-Stack WordPress Developer, Web Engineer, and AI & Automation enthusiast based in Dhaka, Bangladesh, with 3+ years of agency, corporate, and freelance experience building scalable websites and digital systems.',
+  },
+  {
+    id: 'services',
+    question: 'What services does Nihal Thamid specialize in?',
+    answer:
+      'He specializes in custom WordPress development, dynamic website architecture (ACF, CPT, JetEngine, Crocoblock), WooCommerce and Shopify eCommerce builds, HTML/CSS/JavaScript/PHP engineering, REST API and CRM integrations (HubSpot, GoHighLevel), AI workflow automation (n8n, Make, Zapier, OpenAI API), and performance, security, and technical SEO optimization.',
+  },
+  {
+    id: 'international',
+    question: 'Does Nihal Thamid work with international clients and remote teams?',
+    answer:
+      'Yes. He collaborates remotely with international businesses, digital agencies, and product teams across time zones, communicating in professional working English and native Bangla with structured updates and end-to-end delivery.',
+  },
+  {
+    id: 'stack',
+    question: 'Which WordPress builders and eCommerce platforms does he use?',
+    answer:
+      'He works across custom WordPress themes and plugins as well as Gutenberg, Elementor, Breakdance, Divi, WPBakery, and Avada, paired with ACF, CPT, JetEngine, Crocoblock, and JetSmartFilters for dynamic content. For eCommerce, he builds and customizes WooCommerce and Shopify storefronts.',
+  },
+  {
+    id: 'automation',
+    question: 'How does Nihal Thamid implement AI and workflow automation?',
+    answer:
+      'He connects websites, forms, and eCommerce events with CRMs and third-party tools using REST APIs, webhooks, n8n, Make, Zapier, and the OpenAI API—automating lead routing, notifications, data enrichment, and recurring operational tasks.',
+  },
+  {
+    id: 'hire',
+    question: 'How can I hire Nihal Thamid or download his CV?',
+    answer:
+      'You can submit a project inquiry through the contact section on nihalthamid.com, email hnihalthamid@gmail.com directly, connect via LinkedIn (linkedin.com/in/nihalthamid) or GitHub (github.com/NihalThamid), or download his official CV PDF directly from the website.',
+  },
+];
+

@@ -74,6 +74,11 @@ export function Footer() {
                   </a>
                 </li>
                 <li>
+                  <a href="#faq" className="hover:text-brand-primary dark:hover:text-brand-accent transition-colors">
+                    FAQ
+                  </a>
+                </li>
+                <li>
                   <a href="#contact" className="hover:text-brand-primary dark:hover:text-brand-accent transition-colors">
                     Contact
                   </a>

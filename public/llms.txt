@@ -1,0 +1,47 @@
+# Nihal Thamid
+
+> Full-Stack WordPress Developer, Web Engineer, and AI & Automation Specialist based in Dhaka, Bangladesh, building scalable WordPress platforms, eCommerce stores, API integrations, and automated workflows for international clients.
+
+Official website: https://nihalthamid.com
+Full profile dossier: https://nihalthamid.com/llms-full.txt
+CV (PDF): https://nihalthamid.com/assets/nihal-thamid-cv.pdf
+Email: hnihalthamid@gmail.com
+GitHub: https://github.com/NihalThamid
+LinkedIn: https://linkedin.com/in/nihalthamid
+
+## Core Summary
+
+- **Full Name**: H.M.F Al Nihal Thamid Noshin (known professionally as Nihal Thamid)
+- **Role**: Full-Stack WordPress Developer | Web Engineer | AI & Automation Enthusiast
+- **Experience**: 3+ years delivering responsive websites, dynamic WordPress architectures, eCommerce stores, and API integrations in agency, corporate, and freelance environments
+- **Current Position**: WordPress Developer, CMS Department, Scaleup IT Ltd. / Scaleup Agency — Betopia Group (Mar 2025 – Present, Mohakhali, Dhaka)
+- **Previous Position**: Frontend Developer, MIT Solutions Ltd. (Oct 2023 – Jul 2024)
+- **Languages**: Bangla (Native), English (Professional working proficiency)
+- **Availability**: Open to international freelance projects, remote contracts, and full-time web engineering opportunities
+
+## Primary Services
+
+- WordPress Engineering (custom themes, plugins, Gutenberg, Elementor, Breakdance, Divi, WPBakery, Avada)
+- Dynamic Website Architecture (ACF, CPT, JetEngine, Crocoblock, JetSmartFilters, custom queries)
+- eCommerce Development (WooCommerce, Shopify, custom product architectures, checkout optimization)
+- Frontend & Backend Engineering (HTML5, CSS3, JavaScript, jQuery, AJAX, PHP)
+- AI & Workflow Automation (n8n, Make, Zapier, OpenAI API)
+- CRM & API Integration (HubSpot, GoHighLevel, REST API, Webhooks)
+- Performance, Technical SEO & Security (Cloudflare, WP Rocket, LiteSpeed, Core Web Vitals, Wordfence, GA4, GTM)
+
+## Featured Portfolio Projects
+
+- [NEXORA ToolPilot](https://nexora-toolpilot.onrender.com/): AI tools directory, SaaS comparison, and affiliate platform
+- [PureBullion](https://purebullion.com/): Financial intelligence platform (verified CV contribution: custom theme development, embedded market charts, clocks, countdowns, FAQ, and waitlist interface)
+- [Tone Keyboard](https://tonekeyboard.ch/): Swiss privacy-first virtual keyboard communication SaaS website
+- [Cyril Callister Foundation](https://cyrilcallisterfoundation.org/): Heritage museum and online WooCommerce store in Beaufort, Victoria
+- [Venice of the East Gems & Jewelry](https://veniceoftheeast.kinsta.cloud/): B2B fine jewelry manufacturer corporate website
+- [Mitogenesis Health](https://mitogenesis.health/): Integrative medicine clinic website (verified CV contribution: categorized treatments and conditions, nested navigation, articles, enquiries, and patient portal access)
+- [Baywise](https://thebaywise.com/): Bilingual (English & Spanish) tax preparation, bookkeeping, and digital marketing firm website in El Sobrante, California
+- [Beekman 1802](https://beekman1802.com/): Shopify eCommerce storefront for goat-milk skincare, bath, and body care collections
+- [Porter & York](https://porterandyork.com/): Online butcher shop and direct-to-consumer eCommerce storefront for hand-cut meats and seafood
+
+## Education & Certification
+
+- United International University — Department of Computer Science & Engineering (CSE), Dhaka
+- Full Stack Web Development Certification — Shikhbe Shobai (10-month program)

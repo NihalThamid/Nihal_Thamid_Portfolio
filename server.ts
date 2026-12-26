@@ -31,6 +31,19 @@ async function startServer() {
   const app = express();
   app.use(express.json({ limit: '100kb' }));
 
+  // Keep API routes out of search engine indexes
+  app.use('/api', (_req, res, next) => {
+    res.setHeader('X-Robots-Tag', 'noindex, nofollow');
+    next();
+  });
+
+  // Explicit UTF-8 plain text headers for GEO/AI crawler discovery files
+  app.use(['/llms.txt', '/llms-full.txt', '/humans.txt', '/robots.txt'], (_req, res, next) => {
+    res.setHeader('Content-Type', 'text/plain; charset=utf-8');
+    res.setHeader('X-Robots-Tag', 'all');
+    next();
+  });
+
   app.get('/api/health', (_req, res) => {
     res.json({
       ok: true,

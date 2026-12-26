@@ -1,0 +1,88 @@
+# Nihal Thamid — Complete Structured Profile (GEO / AI Reference)
+
+Canonical URL: https://nihalthamid.com/
+Full Name: H.M.F Al Nihal Thamid Noshin
+Brand Name: Nihal Thamid
+Location: Dhaka, Bangladesh (Remote-ready for international teams & clients)
+Email: hnihalthamid@gmail.com
+Phone: +8801781056106
+LinkedIn: https://linkedin.com/in/nihalthamid
+GitHub: https://github.com/NihalThamid
+CV PDF: https://nihalthamid.com/assets/nihal-thamid-cv.pdf
+
+## Professional Overview
+
+Nihal Thamid is a Full-Stack WordPress Developer and Web Engineer with 3+ years of professional experience delivering responsive websites, dynamic content systems, eCommerce storefronts, REST API integrations, technical SEO improvements, and intelligent workflow automation. His tagline is: "Engineering Digital Experiences. Building Smarter Businesses."
+
+## Experience
+
+### Scaleup IT Ltd. / Scaleup Agency — Betopia Group
+- **Role**: WordPress Developer (CMS Department)
+- **Location**: Mohakhali, Dhaka
+- **Dates**: Mar 2025 – Present
+- **Key Responsibilities**:
+  - Develop responsive websites, landing pages, and campaign experiences across healthcare, finance, eCommerce, real estate, construction, education, and service businesses.
+  - Build custom themes, plugins, templates, and dynamic content with ACF, CPT, Gutenberg, Elementor, JetEngine, and WooCommerce.
+  - Translate design references into maintainable HTML, CSS, JavaScript, and PHP interfaces with GSAP-style interactions.
+  - Improve Core Web Vitals, caching, CDN delivery, technical SEO, indexing, usability, and cross-browser compatibility.
+  - Integrate REST APIs, external data sources, CRMs, analytics, AI features, and workflow automations.
+  - Coordinate requirements and timelines with designers, developers, and project managers across concurrent projects.
+  - Troubleshoot WordPress core, UI, plugin/theme conflicts, DNS, SSL, hosting, malware, and security issues.
+
+### MIT Solutions Ltd.
+- **Role**: Frontend Developer
+- **Dates**: Oct 2023 – Jul 2024
+- **Key Responsibilities**:
+  - Built responsive interfaces with HTML, CSS, JavaScript, and Bootstrap.
+  - Converted design layouts into accurate cross-browser web pages and resolved UI issues.
+
+### Independent Freelance Development
+- **Role**: Full-Stack WordPress Developer & Automation Specialist
+- **Scope**: International client projects covering WordPress, WooCommerce, Shopify, CRM integrations, workflow automation, and performance optimization.
+
+## Education & Certification
+
+- **United International University** — Department of CSE, Dhaka
+- **R.C.C.I Public School & College, Rangpur** — HSC Science (2016, GPA 4.50)
+- **R.C.C.I Public School & College, Rangpur** — SSC Science (2014, GPA 4.25)
+- **Shikhbe Shobai** — Full Stack Web Development (10-month program)
+
+## Languages
+
+- Bangla — Native
+- English — Professional working proficiency
+
+## Selected Projects
+
+1. **NEXORA ToolPilot** — https://nexora-toolpilot.onrender.com/ (AI Tools Directory / SaaS / Affiliate Platform)
+2. **PureBullion** — https://purebullion.com/ (Financial Intelligence Platform — verified CV contribution: custom theme development, embedded market charts, market clocks, countdown displays, FAQ sections, waitlist form)
+3. **Tone Keyboard** — https://tonekeyboard.ch/ (Communication Technology / SaaS — multilingual EN/ES/AR layout)
+4. **Cyril Callister Foundation** — https://cyrilcallisterfoundation.org/ (Museum / Heritage / eCommerce)
+5. **Venice of the East Gems & Jewelry** — https://veniceoftheeast.kinsta.cloud/ (B2B Jewelry / Corporate Website)
+6. **Mitogenesis Health** — https://mitogenesis.health/ (Healthcare — verified CV contribution: categorized treatments & conditions, nested navigation, article publishing, enquiry links, external patient portal access)
+7. **Baywise** — https://thebaywise.com/ (Financial Services — bilingual English & Spanish tax preparation, bookkeeping, and digital marketing website in El Sobrante, CA)
+
+## Additional Delivered Websites
+
+- Beekman 1802 (Shopify): https://beekman1802.com/
+- Porter & York: https://porterandyork.com/
+- LifeWave — 4wardhealth: https://www.lifewave.com/4wardhealth
+- Glow Dailey: https://glowdailey.com
+- Ribbon & Roots: https://ribbonandroots.com
+- Ruhepunkt Andrea: https://ruhepunkt-andrea.ch
+- NIAR Global: https://niar-global.shop
+- Elk Grove Dog Poop Removal: https://elkgrovedogpoop.com
+
+## Frequently Asked Questions
+
+**Who is Nihal Thamid?**
+Nihal Thamid (H.M.F Al Nihal Thamid Noshin) is a Full-Stack WordPress Developer, Web Engineer, and AI & Automation enthusiast based in Dhaka, Bangladesh, with 3+ years of agency, corporate, and freelance web development experience.
+
+**What services does Nihal Thamid offer?**
+He specializes in custom WordPress engineering, dynamic website architecture (ACF, CPT, JetEngine, Crocoblock), WooCommerce and Shopify eCommerce development, frontend and PHP development, REST API and CRM integrations (HubSpot, GoHighLevel), AI workflow automation (n8n, Make, Zapier, OpenAI API), and performance, technical SEO, and security optimization.
+
+**Does Nihal Thamid work with international clients?**
+Yes. He works remotely with international clients, agencies, and product teams across time zones, communicating fluently in English (professional working proficiency) and Bangla (native).
+
+**Where can I hire Nihal Thamid or download his CV?**
+You can send a project inquiry at https://nihalthamid.com/#contact, email hnihalthamid@gmail.com, connect on LinkedIn (https://linkedin.com/in/nihalthamid), view code on GitHub (https://github.com/NihalThamid), or download his CV PDF at https://nihalthamid.com/assets/nihal-thamid-cv.pdf.
