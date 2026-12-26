@@ -447,6 +447,31 @@ export const PROJECTS: ProjectItem[] = [
       'Google Reviews carousel, remote consultation CTAs, and structured FAQ accordion',
     ],
   },
+  {
+    id: 'lounge-lizard',
+    index: '08',
+    name: 'Lounge Lizard',
+    category: 'Digital Agency / Web Design & Marketing',
+    filterTags: ['WordPress & CMS', 'eCommerce'],
+    visualDirection: 'Bold coral-red, charcoal photography, and editorial agency layout',
+    liveUrl: 'https://www.loungelizard.com/',
+    displayUrl: 'loungelizard.com',
+    previewImage: `${import.meta.env.BASE_URL}assets/projects/lounge-lizard-preview.webp`,
+    fullPageImage: `${import.meta.env.BASE_URL}assets/projects/lounge-lizard.webp`,
+    alt: 'Lounge Lizard homepage screenshot showing bold coral-red and dark agency hero for New York web design and digital marketing',
+    shortDescription:
+      'High-impact agency website for New York web design and digital marketing firm Lounge Lizard — presenting custom WordPress, Shopify, and Magento development, SEO/GEO marketing services, featured case studies, client testimonials, and insights.',
+    contribution:
+      'Editable: Confirm exact WordPress/web development scope and custom implementation details.',
+    contributionVerified: false,
+    technologies: ['WordPress', 'Custom Sections', 'Technical SEO', 'Performance'],
+    techVerified: false,
+    highlights: [
+      'Bold coral-red split hero with layered photography and agency metrics band',
+      'Interactive 6-step delivery accordion, featured work carousel, and FAQ module',
+      'Dedicated portfolio showcase, partner marquee, testimonials, and insights hub',
+    ],
+  },
 ];
 
 // Additional delivered projects (portfolio & verified CV archive)
