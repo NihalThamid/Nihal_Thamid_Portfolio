@@ -39,6 +39,7 @@ LinkedIn: https://linkedin.com/in/nihalthamid
 - [Mitogenesis Health](https://mitogenesis.health/): Integrative medicine clinic website (verified CV contribution: categorized treatments and conditions, nested navigation, articles, enquiries, and patient portal access)
 - [Baywise](https://thebaywise.com/): Bilingual (English & Spanish) tax preparation, bookkeeping, and digital marketing firm website in El Sobrante, California
 - [Lounge Lizard](https://www.loungelizard.com/): New York web design, WordPress, Shopify, and digital marketing agency website
+- [CentrAINet](https://centrainet.com/): Enterprise cloud security, Azure & AWS architecture, DevOps, and AI automation platform website
 - [Beekman 1802](https://beekman1802.com/): Shopify eCommerce storefront for goat-milk skincare, bath, and body care collections
 - [Porter & York](https://porterandyork.com/): Online butcher shop and direct-to-consumer eCommerce storefront for hand-cut meats and seafood
 

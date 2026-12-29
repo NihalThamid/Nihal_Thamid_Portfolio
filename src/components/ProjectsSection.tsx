@@ -429,22 +429,26 @@ export function ProjectsSection() {
           </motion.article>
         )}
 
-        {/* Supporting Projects Grid (Zero-orphan editorial grid on All) */}
+        {/* Supporting Projects Grid (Zero-orphan editorial grid on All: 2+3+3 for 8 cards) */}
         <div
           className={cn(
             'grid grid-cols-1 gap-6',
-            showFeaturedSplit && gridProjects.length === 7
+            showFeaturedSplit && (gridProjects.length === 7 || gridProjects.length === 8)
               ? 'md:grid-cols-2 lg:grid-cols-6'
               : 'md:grid-cols-2 lg:grid-cols-3',
           )}
         >
           {gridProjects.map((project, idx) => {
             const spanClass =
-              showFeaturedSplit && gridProjects.length === 7
-                ? idx < 4
+              showFeaturedSplit && gridProjects.length === 8
+                ? idx < 2
                   ? 'lg:col-span-3'
                   : 'lg:col-span-2'
-                : '';
+                : showFeaturedSplit && gridProjects.length === 7
+                  ? idx < 4
+                    ? 'lg:col-span-3'
+                    : 'lg:col-span-2'
+                  : '';
 
             return (
               <motion.article

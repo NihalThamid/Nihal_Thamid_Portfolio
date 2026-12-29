@@ -115,7 +115,8 @@ export const PROFILE = {
   email: 'hnihalthamid@gmail.com',
   phone: '+880 1781-056106',
   portraitAsset: `${import.meta.env.BASE_URL}assets/nihal-portrait.webp`,
-  workspaceAsset: `${import.meta.env.BASE_URL}assets/nihal-workspace.webp`, // Optional replaceable photo
+  // Optional: add public/assets/nihal-workspace.webp and set to `${import.meta.env.BASE_URL}assets/nihal-workspace.webp`
+  workspaceAsset: '',
   cvAsset: `${import.meta.env.BASE_URL}assets/nihal-thamid-cv.pdf`,
   cvDownloadName: 'Nihal-Thamid-CV.pdf',
   social: {
@@ -470,6 +471,31 @@ export const PROJECTS: ProjectItem[] = [
       'Bold coral-red split hero with layered photography and agency metrics band',
       'Interactive 6-step delivery accordion, featured work carousel, and FAQ module',
       'Dedicated portfolio showcase, partner marquee, testimonials, and insights hub',
+    ],
+  },
+  {
+    id: 'centrainet',
+    index: '09',
+    name: 'CentrAINet',
+    category: 'Cloud Security / AI & Automation Platform',
+    filterTags: ['SaaS & AI', 'WordPress & CMS'],
+    visualDirection: 'Deep dark navy with electric cyan and subtle crimson-accented cards',
+    liveUrl: 'https://centrainet.com/',
+    displayUrl: 'centrainet.com',
+    previewImage: `${import.meta.env.BASE_URL}assets/projects/centrainet-preview.webp`,
+    fullPageImage: `${import.meta.env.BASE_URL}assets/projects/centrainet.webp`,
+    alt: 'CentrAINet homepage screenshot showing dark enterprise cloud security and intelligent automation hero in navy and cyan',
+    shortDescription:
+      'Enterprise cloud security and intelligent automation platform website featuring Azure and AWS cloud architecture services, landing zone implementation, DevOps & integration, AI productivity agents, blog insights, and consultation booking.',
+    contribution:
+      'Editable: Confirm exact WordPress/web development scope and custom implementation details.',
+    contributionVerified: false,
+    technologies: ['Responsive Web', 'UI Architecture', 'Lead Generation', 'Technical SEO'],
+    techVerified: false,
+    highlights: [
+      'Dark-first enterprise hero with electric cyan highlights and consultation CTAs',
+      'Structured consulting pillars (01–04) and 6-card cloud & AI solutions showcase',
+      'Resource blog grid, interactive carousel, and detailed consultation inquiry form',
     ],
   },
 ];

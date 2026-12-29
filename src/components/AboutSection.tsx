@@ -23,7 +23,7 @@ export function AboutSection() {
             transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
             className="lg:col-span-5"
           >
-            {!workspaceError ? (
+            {PROFILE.workspaceAsset && !workspaceError ? (
               <div className="rounded-2xl overflow-hidden border border-border-light dark:border-border-dark bg-bg-light dark:bg-elevated-dark aspect-[4/3]">
                 <img
                   src={PROFILE.workspaceAsset}
