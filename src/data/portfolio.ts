@@ -498,6 +498,31 @@ export const PROJECTS: ProjectItem[] = [
       'Resource blog grid, interactive carousel, and detailed consultation inquiry form',
     ],
   },
+  {
+    id: 'soundtrack-my-night',
+    index: '10',
+    name: 'Soundtrack My Night',
+    category: 'Interactive Web App / Wedding Music Quiz SaaS',
+    filterTags: ['SaaS & AI', 'WordPress & CMS'],
+    visualDirection: 'Dark obsidian theme with magenta-to-purple gradient accents and romantic wedding photography',
+    liveUrl: 'https://soundtrackmynight.com/',
+    displayUrl: 'soundtrackmynight.com',
+    previewImage: `${import.meta.env.BASE_URL}assets/projects/soundtrack-my-night-preview.webp`,
+    fullPageImage: `${import.meta.env.BASE_URL}assets/projects/soundtrack-my-night.webp`,
+    alt: 'Soundtrack My Night homepage screenshot showing dark wedding playlist quiz SaaS hero with pink and purple accents',
+    shortDescription:
+      'Interactive wedding playlist generator and music quiz platform created by Ireland’s DJ & SAX® — guiding couples through a 60-second vibe quiz to receive personalized Spotify playlist suggestions, entrance songs, and first-dance ideas.',
+    contribution:
+      'Editable: Confirm exact WordPress/web development scope and quiz/playlist integration details.',
+    contributionVerified: false,
+    technologies: ['Responsive Web', 'Interactive Quiz Flow', 'Lead Generation', 'Technical SEO'],
+    techVerified: false,
+    highlights: [
+      'High-converting dark hero with sunset wedding photography and quiz CTAs',
+      '3-step playlist workflow, award badges, couple testimonials, and playlist slider',
+      'Free vs. Full playlist pricing comparison, creator story card, and FAQ accordion',
+    ],
+  },
 ];
 
 // Additional delivered projects (portfolio & verified CV archive)

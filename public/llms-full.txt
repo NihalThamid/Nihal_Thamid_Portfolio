@@ -63,6 +63,7 @@ Nihal Thamid is a Full-Stack WordPress Developer and Web Engineer with 3+ years 
 7. **Baywise** — https://thebaywise.com/ (Financial Services — bilingual English & Spanish tax preparation, bookkeeping, and digital marketing website in El Sobrante, CA)
 8. **Lounge Lizard** — https://www.loungelizard.com/ (Digital Agency — New York web design, WordPress, Shopify, and digital marketing agency website)
 9. **CentrAINet** — https://centrainet.com/ (Cloud Security / AI & Automation — enterprise Azure & AWS architecture, DevOps, and AI productivity agents website)
+10. **Soundtrack My Night** — https://soundtrackmynight.com/ (Interactive Web App / Music Quiz SaaS — wedding playlist generator created by DJ & SAX® in Ireland)
 
 ## Additional Delivered Websites
 

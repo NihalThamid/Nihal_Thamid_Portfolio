@@ -429,7 +429,7 @@ export function ProjectsSection() {
           </motion.article>
         )}
 
-        {/* Supporting Projects Grid (Zero-orphan editorial grid on All: 2+3+3 for 8 cards) */}
+        {/* Supporting Projects Grid (Symmetric 3x3 on desktop for 9 supporting cards) */}
         <div
           className={cn(
             'grid grid-cols-1 gap-6',
