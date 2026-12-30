@@ -542,6 +542,20 @@ export const ARCHIVE_PROJECTS: ArchiveProject[] = [
     category: 'eCommerce',
   },
   {
+    name: 'Aus Air Conditioners',
+    url: 'https://www.ausairconditioners.com.au/',
+    displayUrl: 'ausairconditioners.com.au',
+    scope: 'Australian online air conditioning warehouse offering split, multi-head, and ducted systems from major brands with sizing calculators and Australia-wide delivery.',
+    category: 'eCommerce · Retail',
+  },
+  {
+    name: 'GreenLeaf Commercial Cleaning',
+    url: 'https://greenleafcleaningservices.com/',
+    displayUrl: 'greenleafcleaningservices.com',
+    scope: 'Eco-friendly commercial cleaning website based in Edinburgh, Scotland covering hotel housekeeping, office cleaning, retail deep cleans, and linen/laundry services.',
+    category: 'Commercial Services',
+  },
+  {
     name: 'LifeWave — 4wardhealth',
     url: 'https://www.lifewave.com/4wardhealth',
     displayUrl: 'lifewave.com/4wardhealth',
