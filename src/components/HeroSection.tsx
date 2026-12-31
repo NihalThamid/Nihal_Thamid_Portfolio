@@ -4,11 +4,13 @@ import { ArrowDownRight, Download, Mail } from 'lucide-react';
 import { PROFILE, SNAPSHOT_METRICS } from '@/src/data/portfolio';
 import { ButtonLink } from '@/src/components/ui/button';
 import { GitHubIcon, LinkedInIcon } from '@/src/components/BrandIcons';
+import { NewYearBanner, NewYearFireworksCanvas } from '@/src/components/NewYearBanner';
 
 export function HeroSection() {
   const containerRef = useRef<HTMLElement>(null);
   const prefersReducedMotion = useReducedMotion();
   const [portraitError, setPortraitError] = useState(false);
+  const [celebrateSignal, setCelebrateSignal] = useState(0);
 
   const mouseX = useMotionValue(0);
   const mouseY = useMotionValue(0);
@@ -53,7 +55,12 @@ export function HeroSection() {
         aria-hidden="true"
       />
 
-      <div className="relative mx-auto max-w-[1280px] px-5 sm:px-8 pt-12 pb-16 lg:pt-16 lg:pb-20">
+      {/* Ambient & interactive New Year 2027 fireworks layer */}
+      <NewYearFireworksCanvas burstSignal={celebrateSignal} />
+
+      <div className="relative z-10 mx-auto max-w-[1280px] px-5 sm:px-8 pt-8 pb-16 lg:pt-10 lg:pb-20">
+        <NewYearBanner onCelebrate={() => setCelebrateSignal((n) => n + 1)} />
+
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center min-h-[calc(100svh-12rem)]">
           {/* Left Column — Editorial Typography */}
           <div className="lg:col-span-7 flex flex-col items-start">
